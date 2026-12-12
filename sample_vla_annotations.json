@@ -1,0 +1,54 @@
+
+{
+  "project": "Vision-Language-Action Manipulation QA",
+  "action_vocabulary": [
+    "reach",
+    "grasp",
+    "lift",
+    "place",
+    "release"
+  ],
+  "frames": [
+    {
+      "id": "f_001",
+      "timestamp_ms": 0,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "f_002",
+      "timestamp_ms": 100,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "f_003",
+      "timestamp_ms": 200,
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "annotations": [
+    {
+      "id": "a_101",
+      "frame_id": "f_001",
+      "track_id": "hand_right",
+      "action_label": "reach",
+      "bbox": [310, 220, 120, 140]
+    },
+    {
+      "id": "a_102",
+      "frame_id": "f_002",
+      "track_id": "hand_right",
+      "action_label": "grasp",
+      "bbox": [345, 240, 118, 138]
+    },
+    {
+      "id": "a_103",
+      "frame_id": "f_003",
+      "track_id": "hand_right",
+      "action_label": "lift",
+      "bbox": [360, 215, 115, 135]
+    }
+  ]
+}
